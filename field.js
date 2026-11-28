@@ -353,7 +353,7 @@
     colors = [rgb("--a"), rgb("--b"), mix(muted, ground, dark ? 0.1 : 0.15), mix(muted, ground, dark ? 0.45 : 0.55), ground];
     const g = colors[2];
     bondColor = `rgba(${g[0]},${g[1]},${g[2]},${dark ? 0.55 : 0.5})`;
-    alpha = dark ? 0.9 : 0.85;
+    alpha = dark ? 0.55 : 0.5;   // how strongly the field shows: lower is fainter
     group();
   }
 
